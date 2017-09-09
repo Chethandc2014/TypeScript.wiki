@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # [[FAQ]]
 Please see the [[FAQ]] for common questions, suggestions, and other useful information.
 
@@ -33,6 +33,3 @@ Please see the [[FAQ]] for common questions, suggestions, and other useful infor
 * [Type Compatibility](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/Type%20Compatibility.md)
 * [Writing Declaration (`.d.ts`) Files](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/declaration%20files/Introduction.md)
 * [JSX](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/JSX.md)
-=======
-Welcome to the TypeScript wiki!
->>>>>>> 87ae9849cee836dca660524df8a810fb48e344ca
